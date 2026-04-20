@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-gold: #D4AF37;
+  --color-gold-light: #F9E29C;
+  --color-gold-dark: #A67C00;
+  
+  --color-premium-black: #0A0A0A;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-zinc-900 font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .text-gold-gradient {
+    @apply bg-gradient-to-b from-gold-light via-gold to-gold-dark bg-clip-text text-transparent;
+  }
+  
+  .border-gold {
+    @apply border border-gold/40;
+  }
+  
+  .bg-gold-gradient {
+    @apply bg-gold;
+  }
+
+  .premium-shadow {
+    filter: drop-shadow(0 5px 15px rgba(0,0,0,0.5));
+  }
+
+  .vertical-rl {
+    writing-mode: vertical-rl;
+  }
+}
